@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Virtual environments
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Data files (large - do not commit)
+data/*.tsv
+data/*.csv
+
+# Results (except README)
+results/*
+!results/README.md
+
+# Images (except README)
+images/*
+!images/README.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive files
+.env
+*.pem
+*.key
+
+# Logs
+*.log
